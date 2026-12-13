@@ -1,4 +1,4 @@
-CS@UMich with interest in **AI model architectures** and **distributed training**.
+CS@UMich with interest in **3D representations** and **computer graphics**.
 
 #### 🔭 Check out my [Portfolio Website](https://yuchen-portfolio-one.vercel.app)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
